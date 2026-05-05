@@ -46,7 +46,7 @@ public class Employee implements Payable{
         System.out.println("-------------------------------------------");
         System.out.println("Total invoice : " + this.getTotalInvoice());
         System.out.println("===========================================");
-        System.out.println("Total gaji karyawan(dipotong invoice) " + this.getPayableAmount());
+        System.out.println("Total gaji karyawan(dipotong invoice) :" + this.getPayableAmount());
         System.out.println("===========================================");
     }
 }
